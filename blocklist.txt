@@ -2,4 +2,6 @@
 ! Descrição: Lista de bloqueio pessoal do Luis
 ! Atualizado: 10/07/2026
 ! Versão: 1.0.2209
-|| yandex.ru^
+!Regex
+/torrent/
+/xnxx/
