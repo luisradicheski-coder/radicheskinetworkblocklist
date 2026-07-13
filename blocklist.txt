@@ -2,6 +2,9 @@
 ! Descrição: Lista de bloqueio pessoal do Luis
 ! Atualizado: 10/07/2026
 ! Versão: 1.0.2215
-!Regex
+# Regex
 /torrent/
 /xnxx/
+/vpn/
+/apk/
+/proxy/
